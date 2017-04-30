@@ -1,6 +1,6 @@
 # Commands
 
-Commands are divided into 3 categories: *Everyone, Moderators, Streamer, Developer*.
+Commands are divided into 4 categories: *Everyone, Moderators, Streamer, Developer*.
 
 Currently, additions to any of these categories must be made in the `/src/users.js` file.
 
