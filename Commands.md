@@ -60,3 +60,4 @@ Returns: "HumbleLife_emote __username__, cherish the life of this chat well..."
 + add support to call current channel follower count in chat
 + add support to have a new follower alert in chat
 + add support for an "!uptime" command
++ add support for a reason to be given when someone is timed-out
