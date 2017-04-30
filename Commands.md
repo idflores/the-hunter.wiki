@@ -22,11 +22,13 @@ Syntax: `!snipe <username>`
 
 Returns: "__username__, you've been wounded! Jebaited_emote This is your warning bleedPurple_emote"
 
-### _Timeout (same as "Purge" but with specified time)_
+### _Timeout_
 
 Syntax: `!snipe <username> [seconds]`
 
 Returns: "__username__, you've been wounded! Jebaited_emote This is your warning bleedPurple_emote [__seconds__ seconds healing time]"
+
+Note: same as **_Purge_** but with a specified time
 
 ### _Ban_
 
