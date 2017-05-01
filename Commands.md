@@ -64,3 +64,4 @@ Returns: "HumbleLife_emote __username__, cherish the life of this chat well..."
 + add support for chat monitoring and automatic timeout's for blacklisted words
 + add music support
 + add blacklist support for users who abuse certain commands (useful for users who don't request appropriate songs)
++ add support to blacklist urls, songs, etc.
